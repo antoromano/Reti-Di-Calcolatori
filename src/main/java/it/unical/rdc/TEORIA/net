@@ -1,0 +1,36 @@
+Classe java.net.InetAddress è un identificatore di rete (IP)
+
+
+
+Classe java.net.Socket 
+ogni socket è connesso ad un (host,porta) precisi
+s.getInputStream : restituisce lo stream di input del socket, ossia i dati provenienti dal socket
+s.getOutputStream : restituisce lo stream di output del socket, ossia per scrivere dati nel socket
+
+
+Classe java.net.ServerSocket
+crea un socket lato server che controlla una porta
+con il metodo accept(), tale server si mette in attesa di ricevere richieste da altri socket
+
+
+Classe java.net.MulticastSocket
+estende la classe java.net.DatagramSocket
+il costruttore riceve una porta locale a cui collegare il socket quando creato
+s.joinGroup(IP) si collega al gruppo multicast con ip IP, lo lascia con s.leaveGroup
+
+
+
+Classe java.net.URL
+il costruttore URL(string s) crea un url a partire dalla stringa s
+il costruttore URL (protocol,host,port,file) crea un url più specifico
+url.openConnection ritorna un oggetto URLConnection che gestisce una connesione alla risorsa
+url.openStream restituisce il flusso di input dalla risorsa verso il socket locale
+
+
+Classe java.net.URLConnection
+Per crearlo occore usare url.openConnection()
+Si impostano i metodi set() per impostare la connessine
+c.connect() connette il socket con il server e recupera l'intestazione.
+Con i metodi get() è possibile richiedere i campi standard
+c.getInputStream e c.getOutputStream ritorano i relativi flussi per ricevere e inviare dati al server
+

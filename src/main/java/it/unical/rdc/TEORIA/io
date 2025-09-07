@@ -1,0 +1,17 @@
+lettura di STRINGHE (ricezione)
+in = new BufferedReader(new InputStreamReader(socket.getInputStream()))
+in.readLine() : bloccante finchè non riceve una stringa con un /n 
+in.read() : legge una stringa senza /n
+
+lettura di OGGETTI (ricezione)
+inO = new ObjectInputStream(socket.getInputStream)
+inO.readObject : restituisce un oggetto che va castizzato nel tipo in cui ci aspettiamo di riceverlo
+
+scrittura di STRINGHE (trasmissione)
+out = new PrintWriter(socket.getOutputStream(),true)
+out.writeLine() : scrive una stringa con /n
+out.write() : scrive una stringa senza /n
+
+scrittura di OGGETTI (trasmissione)
+outO = new ObjectOutputStream(socket.getOutputStream)                        
+outO.Object : scriviamo un oggetto sullo stream collegato
